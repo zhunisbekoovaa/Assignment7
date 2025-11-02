@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Основные карточки блоков */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 70%;
+  margin: 15px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Важно: текст не должен быть по центру */
+.card h2,
+.card p,
+.card ul,
+.card input,
+.card a {
+  text-align: left;
+}
+
+/* Кнопки */
+button {
+  background: #6a5acd;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5647d8;
+}
+
+/* Картинки */
+.image {
+  width: 150px;
+  border-radius: 10px;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Slide panel */
+.panel {
+  padding: 10px;
+  background: #ecebff;
+  border-radius: 6px;
+  display: none;
+  margin-top: 10px;
+}
+
+/* Анимируемый бокс */
+#box {
+  width: 70px;
+  height: 70px;
+  background: #6a5acd;
+  border-radius: 10px;
+  position: relative;
+  margin-top: 10px;
+}
